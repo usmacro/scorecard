@@ -7,13 +7,13 @@ ever removed.
 
 ## The file
 
-`calls.jsonl` — one JSON object per line, append-only, in the order the lines were written. The ledger holds 42 lines:
-25 calls, 13 resolutions and 4 corrections, the first call made on 2026-09-19.
+`calls.jsonl` — one JSON object per line, append-only, in the order the lines were written. The ledger holds 47 lines:
+29 calls, 14 resolutions and 4 corrections, the first call made on 2026-09-19.
 
 **A call line** (`status` `pending`), written the night the site first showed the call:
 
 ```
-{"basis":"capture","composite":"momentum","data_month":"2026-11","evidence":"https://usmacro.com/state-of-the-economy?date=2026-11-19","first_published":"2026-11-19","from":"healthy","from_rung":1,"h":"54c0cedc5033c89887040d62f2d2611250323b983dc11f3f6cce0700f8742927","id":"band-momentum-2026-11-19","live_score":"59.31","made_on":"2026-11-19","page":"/state-of-the-economy/methodology#band-crossing","reading":"live score 59.31 at the 15:20 UTC capture","rule":"A band crossing is a call the day the live reading first shows it. It held if the next month to settle after the crossing reads in the new band or beyond it in the same direction; it did not hold otherwise. The window ends when that month settles.","settles":"2026-11","status":"pending","subject":"Momentum","to":"neutral","to_rung":2,"type":"gauge_band","window":"on that month's settle date, the day its month-end score is written to the record, never restated after","window_end":"2026-12-06"}
+{"basis":"settled","commit":"4fab01cc2271c5d5f9e32b6aa6c087bffad43850","composite":"inflation_regime","data_month":"2026-11","engine":"0.5.1-ir-vintage","evidence":"https://usmacro.com/state-of-the-economy?date=2026-12-06","first_published":"2026-12-06","from":null,"h":"b40f2553226b433b66fa17c0b19e24937095d7b9e1413749bd01570841431ab4","horizon":3,"id":"trajectory-inflation_regime-2026-11-settled","made_on":"2026-12-06","page":"/state-of-the-economy/methodology#trajectory-calls","reading":"Nov 2026 settled at 29.0, -0.8 from Aug 2026's 29.8","rule":"A trajectory call is the state a gauge card shows when a month settles, with its horizon. It held if, when the month that many months later settles, the score as first published moved the called way by at least the card's own threshold (for Stable, stayed within it).","score":28.96875,"settles":"2027-02","state":"stable","status":"pending","subject":"Inflation Regime","threshold":5.0,"to":"stable · 3 mo","type":"trajectory","window":"on the settle date of the month that many months later, when its score as first published is written to the record","window_end":"2027-03-08"}
 ```
 
 - `id` — the call's key; a resolution carries the same `id`.
