@@ -59,7 +59,7 @@ keys sorted, no spaces) must equal its `h`.
 
 ## Independent archive
 
-The Wayback Machine holds a capture of the ledger taken 2026-12-11 — https://web.archive.org/web/20261211235508/https://raw.githubusercontent.com/usmacro/scorecard/main/calls.jsonl — and of that night's hash file — https://web.archive.org/web/20261214235526/https://raw.githubusercontent.com/usmacro/scorecard/main/hashes/2026-12-14.txt. The site asks for both after each night's push; the capture is the Internet Archive's own copy, outside this repository and the site.
+The Wayback Machine holds a capture of the ledger taken 2026-12-13 — https://web.archive.org/web/20261213235507/https://raw.githubusercontent.com/usmacro/scorecard/main/calls.jsonl — and of that night's hash file — https://web.archive.org/web/20261215235525/https://raw.githubusercontent.com/usmacro/scorecard/main/hashes/2026-12-15.txt. The site asks for both after each night's push; the capture is the Internet Archive's own copy, outside this repository and the site.
 
 ## Incident
 
