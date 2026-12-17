@@ -7,8 +7,8 @@ ever removed.
 
 ## The file
 
-`calls.jsonl` — one JSON object per line, append-only, in the order the lines were written. The ledger holds 47 lines:
-29 calls, 14 resolutions and 4 corrections, the first call made on 2026-09-19.
+`calls.jsonl` — one JSON object per line, append-only, in the order the lines were written. The ledger holds 49 lines:
+29 calls, 16 resolutions and 4 corrections, the first call made on 2026-09-19.
 
 **A call line** (`status` `pending`), written the night the site first showed the call:
 
